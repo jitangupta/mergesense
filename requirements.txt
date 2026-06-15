@@ -1,0 +1,2 @@
+# Online mode only. Offline heuristic mode needs nothing beyond the Python stdlib.
+openai>=1.0
